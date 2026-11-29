@@ -28,9 +28,10 @@ Step-by-step: how does someone who just cloned your repo get it
 running?
 
 ```bash
-git clone https://github.com/you/your-project
-cd your-project
-./install.sh   # or whatever
+git clone https://github.com/Andrew2192/Chess-pre-move-practicer
+cd Chess-pre-move-practicer
+./gradlew bootRun
+
 ```
 
 ## Usage
