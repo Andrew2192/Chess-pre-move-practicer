@@ -37,16 +37,17 @@ cd your-project
 
 How to actually run the thing, with examples.
 
-```bash
-./backup.sh ~/Documents
-```
+./gradlew bootRun
 
 ## Roadmap
 
 - [X] Settings button + interface
 - [ ] External chess library access
 - [ ] Puzzle racer for premoves
-
+- [ ] 2nd puzzles interface with user-made puzzles
+- [ ] Auto-generated puzzles
+- [ ] Puzzles from a player's real chess.com games
+      
 ## Author
 
 Andrew Wu, github.com/Andrew2192
