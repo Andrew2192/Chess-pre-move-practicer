@@ -21,6 +21,7 @@ function showResult(text) {
   result.hidden = false;
 }
 
+//The first setting in the settings interface
 function playSound() {
   if (soundToggle.checked) {
     let sound = new Audio('move.mp3');
@@ -28,13 +29,14 @@ function playSound() {
   }
 }
 
+//A helper function to countdown n number of seconds
 function countdown(n, callback) {
   if (n === 0 || n < 0) {
     console.log('moved');
     callback();
     return;
   }
-  console.log(n);
+  //Wait exactly 1 (1000ms) second and call countdown again
   setTimeout(() => countdown(n - 1, callback), 1000);
 }
 
@@ -52,38 +54,44 @@ startButton.addEventListener('click', () => {
   board.setPosition(game.fen());
   console.log('Start button pressed');
   let i = 0;
+  //Recursive helper function that calls off each queue element 
+  //until the queue lenth is 0 or an illegal move is detected
   function playNextMove() {
+    //Checks if any move is left in queue
     if (i >= queue.length) {
       //showResult("Queue over");
       return;
     }
   
     let move = null;
+  //Try block implemented if there is an illegal 
+  //move or a move that can't be parsed
   try {
+      //Makes the player's next move
       move = game.move({
       from: queue[i].source,
       to: queue[i].target,
       promotion: 'q' // NOTE: always promote to a queen for example simplicity
       });
       
-      
       console.log("Place successful");
       board.setPosition(game.fen());
       playSound();
     } catch (err) {
+      //If move cannot be parsed
       console.error(err.message);
       showResult(err.message);
       return;
     }
 
+    //Update game status after player's move
     updateStatus();
 
+    //Wait one second, then play black's move
     countdown(1, () => {
       makeRandomMove();
       updateStatus();
-
       i++;
-
       countdown(1, playNextMove);
     });
   }
@@ -94,16 +102,16 @@ startButton.addEventListener('click', () => {
 
 reset.addEventListener('click', () => {
   console.log('Reset button pressed');
-  // Reset game to FEN
+  //reset game to original position
   game.load(fenString);
 
-  // Clear queue 
+  //clear queue 
   queue.length = 0;
   
   //clear board
   board.setPosition(game.fen());
 
-  // Clear game over message
+  //clear game over message
   result.hidden = true;
 
   updateStatus();
