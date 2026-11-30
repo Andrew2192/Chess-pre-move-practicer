@@ -4,14 +4,12 @@ A website that helps you practice premoves in chess.
 
 ## The Problem
 
-In chess, a game is normally played with a clock where, if a player's clock reaches 0 (in most cases), they lose. 
-Some players can't win when they have enough material to win but don't have enough time to think about every move.  
+In chess, a game is normally played with a clock where, if a player's clock reaches 0 (in most cases), they lose. Some players can't win when they have enough material to win but don't have enough time to think about every move.  
 
 
 ## How It Works
 
-When the website loads index.html, the user sees a puzzle
-which is a forced mate in 2. After the user comes up with a premove strategy for it, they can premove that strategy, press start, and the website will tell them if it's the right strategy for that puzzle.
+When the website loads index.html, the user sees a puzzle which is a forced mate in 2. After the user comes up with a premove strategy for it, they can premove that strategy, press start, and the website will execute that sequence of moves with 1 second in between each move. After an illegal move is detected or the sequence of moves ends, the user will have to opportunity to reset by reloading the page or by pressing the reset button. 
 
 ![System diagram](https://github.com/Andrew2192/Chess-pre-move-practicer/blob/main/System%20Diagram.pdf)
 
