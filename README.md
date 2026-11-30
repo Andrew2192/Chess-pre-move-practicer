@@ -28,7 +28,6 @@ which is a forced mate in 2. After the user comes up with a premove strategy for
 git clone https://github.com/Andrew2192/Chess-pre-move-practicer
 cd Chess-pre-move-practicer
 ./gradlew bootRun
-
 ```
 
 ## Usage
