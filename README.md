@@ -17,7 +17,7 @@ When the website loads index.html, the user sees a puzzle which is a forced mate
 
 - **Language:** HTML, JavaScript, Java
 - **Libraries:** chessboard-element, Thymeleaf, chess.js
-- **External tools:** Gradle, Git, VSCode
+- **External tools:** Gradle
 - **Frameworks:** Spring Boot
 
 ## Setup
