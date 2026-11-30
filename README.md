@@ -13,7 +13,7 @@ Some players can't win when they have enough material to win but don't have enou
 When the website loads index.html, the user sees a puzzle
 which is a forced mate in 2. After the user comes up with a premove strategy for it, they can premove that strategy, press start, and the website will tell them if it's the right strategy for that puzzle.
 
-![System diagram]([docs/diagram.png](https://github.com/Andrew2192/Chess-pre-move-practicer/blob/main/System%20Diagram.pdf))
+![System diagram](https://github.com/Andrew2192/Chess-pre-move-practicer/blob/main/System%20Diagram.pdf)
 
 ## Tech Stack
 
