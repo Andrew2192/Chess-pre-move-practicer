@@ -28,25 +28,27 @@ Step-by-step: how does someone who just cloned your repo get it
 running?
 
 ```bash
-git clone https://github.com/you/your-project
-cd your-project
-./install.sh   # or whatever
+git clone https://github.com/Andrew2192/Chess-pre-move-practicer
+cd Chess-pre-move-practicer
+./gradlew bootRun
+
 ```
 
 ## Usage
 
 How to actually run the thing, with examples.
 
-```bash
-./backup.sh ~/Documents
-```
+./gradlew bootRun
 
 ## Roadmap
 
 - [X] Settings button + interface
 - [ ] External chess library access
 - [ ] Puzzle racer for premoves
-
+- [ ] 2nd puzzles interface with user-made puzzles
+- [ ] Auto-generated puzzles
+- [ ] Puzzles from a player's real chess.com games
+      
 ## Author
 
 Andrew Wu, github.com/Andrew2192
