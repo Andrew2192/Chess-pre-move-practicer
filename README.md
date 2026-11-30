@@ -36,10 +36,22 @@ cd Chess-pre-move-practicer
 
 ## Usage
 
-How to actually run the thing, with examples.
+1. Start the server with Gradle:
+   
+```./gradlew bootRun```
 
-./gradlew bootRun
+2. Go to the local website
 
+```http://localhost:8080/index```
+
+3. Make moves with white pieces:
+
+```Example: 1. Kb6 2. Rh8```
+
+4. Press the start button
+
+5. Reset the puzzle by pressing the reset button after the sequence is over
+   
 ## Roadmap
 
 - [X] Settings button + interface
