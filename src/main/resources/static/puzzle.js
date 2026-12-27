@@ -159,8 +159,13 @@ board.addEventListener('drop', (e) => {
   console.log("DEBUG");
   console.log(e.detail);
 
+  if (source === target) {
+    console.log("QUEUE: " + queue);
+    return;
+  }
+
   queue.push({
-    source: source, 
+    source: source,
     target: target
   });
 
